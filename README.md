@@ -90,8 +90,7 @@
   <img height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" alt="Linux" title="Linux">
   <img height="31" src="./assets/icons/zabbix.png" alt="Zabbix" title="Zabbix">
   <img height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/grafana/grafana-original.svg" alt="Grafana" title="Grafana">
-  <!-- TODO: renomeie images.jpg para o nome da ferramenta (ex.: wireshark.png) e ajuste o alt/title abaixo -->
-  <img height="31" src="./assets/icons/images.jpg" alt="NOME DA FERRAMENTA" title="NOME DA FERRAMENTA">
+  <img height="31" src="./assets/icons/deskmanager.jpg" alt="Desk Manager" title="Desk Manager">
 </p>
 
 ### 🎮 Game Dev (hobby e projetos acadêmicos)
